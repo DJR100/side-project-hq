@@ -1,0 +1,8 @@
+# Sensitive files - never commit
+.env
+*.secrets
+credentials/
+
+# OS files
+.DS_Store
+

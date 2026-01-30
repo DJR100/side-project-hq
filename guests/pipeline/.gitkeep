@@ -1,0 +1,27 @@
+# Guest Pipeline
+
+Track personal outreach to high-value guests.
+
+This is YOUR personal outreach - direct invites to:
+- Top engineers from AI/tech companies
+- Founders/CEOs (selectively)
+- VC associates from top funds
+
+---
+
+## Pipeline Stages
+
+| Stage | Meaning |
+|-------|---------|
+| `identified` | Found someone interesting, haven't reached out |
+| `reached_out` | Sent personal invite |
+| `confirmed` | They're coming to an event |
+| `attended` | They came, relationship started |
+| `recurring` | They come regularly, real relationship |
+
+---
+
+## Tracking
+
+Add a `pipeline.csv` or individual files per person here.
+
